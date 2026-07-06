@@ -1,0 +1,36 @@
+1. Tim Berners-Lee :-
+	He created www.com and also the creater of html.
+	
+2. Internet :-
+	Internet is basically a connection between computer and electronic device available on the internet which is use to transfer data from one device to another which follows some set of rules.
+	
+3. How data transfer?
+	you ---> your msg (Hey) ---> whatsapp app (encrypts) ---> sent to router thro radio waves(router provides ip to every device) ---> TCP(packet form data) ---> to whatsapp server --
+	---> TCP ---> your friends router ---> his whatsapp app (decrypts) ---> your friend
+	
+4. Types of network :-
+
+	- Personal Area Network (PAN) use for very short range like bluetooth for example airpod. Low coast, easy to use, wireless but very short range and low security.
+	- Local Area Network (LAN) use for home, school, office. Fast, secure, easy sharing but limited to small area.
+	- Metropolitan Area Network (MAN) use for city to city connection. Costly, complex, traffic overload.
+	- Wide Area Network (WAN) use for country to country connection. Long distance, global use but expensive, slow, security risk.
+	- Campus Area Network (CAN) use in academy like to connect multiple building. Secure, high performance, but costly setup, limited coverage.
+
+5. Topologies :-
+	- BUS is good for small areas, cost effective but it totally depends on backbone cable and if PC B consumes more internet than it will affects other PCs
+		A	  C
+		|	  |
+	-------------------------------    <--- This is backbone
+		    |		|
+		    B		D
+		    
+	- Ring 
+	   --- A ---
+     H ---|    	    |--- B
+   ---|	     	 	|---
+  |			    |
+G |		     	    |
+  |		     	    | C
+   ---|		     	|---
+     F ---|         |--- D
+           --- E ---
