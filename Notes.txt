@@ -1,3 +1,6 @@
+Techniques: Canben, ajayel
+
+
 1. Tim Berners-Lee :-
 	He created www.com and also the creater of html.
 	
@@ -24,7 +27,7 @@
 		    |		|
 		    B		D
 		    
-	- Ring 
+	- Ring topology data transfer faster, cost effective, better works in smaller area and its structure is good, but if a single device failed then whole network is destroyed and       adding new device is bit complicated.
 	   --- A ---
      H ---|    	    |--- B
    ---|	     	 	|---
@@ -34,3 +37,108 @@ G |		     	    |
    ---|		     	|---
      F ---|         |--- D
            --- E ---
+           
+        - Star topology is the easiest to add new device, and best for security but a bit costly.
+        
+        	A	B	C	  D
+        	|	|	|	 /
+        	|	|	|	/
+	     + ------------------------ +
+	     |				|
+   I ------- |				| ------ E
+	     |				|
+	     + ------------------------ +
+	     	|	|		\
+	     	|	|		 \
+	     	H	G		  F
+	     	
+	- Mesh topology, all nodes are connected to each other, if 1 node is broke, then it is easy to determine, and all other nodes won't be affect, data don't lose, and works faster but it is very expensive and adding new device is also complex
+	
+		A -------- B
+		|          |
+		|          |
+		 \        /
+		  \      /
+	     ------\----/
+	     |      \
+	     |	     |
+	     |	     |
+	     C ----- D
+	     
+	 - Tree toplogy is a combination of bus and star topology
+	 
+	 
+	 
+	 
+	 
+	 				A	B	C	  D
+					|	|	|	 /
+					|	|	|	/
+				     + ------------------------ +
+				     |				|
+			   I ------- |				| ------ E
+				     |				|
+				     + ------------------------ +
+				     	|	|		\
+				     	|	|		 \
+				     	|	G		  F
+		 			|
+					| 
+	 ----------------------------------------------------------
+	 	|
+	 	|
+	 	|	B	C	  D
+        	|	|	|	 /
+        	|	|	|	/
+	     + ------------------------ +
+	     |				|
+   I ------- |				| ------ E
+	     |				|
+	     + ------------------------ +
+	     	|	|		\
+	     	|	|		 \
+	     	H	G		  F
+	     	
+	- Hybrid topology means combination of multiple topologies like bus and start, mesh and tree etc.
+	
+	
+6. Open System Interconnection Model (OSI Model):-
+	OSI model contains 7 layers through which the data transfer. From sender perspective, the data goes from top to bottom 7 to 1, and from receiver perspective the it goes from bottom to top 1 to 7.
+	
+	 (Sender Perspective)
+	1. Application Layer :-
+		Application layers use SMTP (for mail), HTTP, FTP(file transfer).It also converts DNS to IP.
+		DDOS attack, HTTP flood happens in this layer.
+		
+	2. Presentation Later :-
+		Presentation layer compresses data, translates data, and encrypts data and make the data easy so that the upcoming layers can understand it easily.
+		
+	3. Session Layer :-
+		Session layer creates a session between sender and receiver and make sure that the data is sent or received, it also creates a checkpoints, for example if 2GB file is downloading and on 70%, the internet connection lost, then it will download again from 0%, but if we add checkpoints for example at 50%, then even if we lost connection at 70%, it will start from 50% and torrent is the best example. It uses protocols like, Net BIOS, RPC, PTTP.
+		
+	4. Transport Layer :-
+		Transport layer breaks data into small packets and send them in the from of packets and also named it in sequence. It also acknowledge that the data is delivered successfully, if not then it sends the data again. It uses TCP, UDP protocol.
+		
+	5. Network Layer :-
+		Network layer assigns IP and routes the data. It uses IP and RIP protocol
+		
+	6. Data Link Layer :-
+		Data link layer identifies IP and then track MAC (Media Access Control) and transfer the data.
+		
+	7. Physical Layer :-
+		Physical layer converts the data into bits and sends it in form of 0's and 1's through radio waves.
+		
+	(In Receiver perspective, the process become opposite.)
+	
+7. Protocol :-
+	1. HTTP/HTTPS :-
+		HTTP protocol is application layer protocol and works on browser and helps to establish connection and ensure that the data is transfer successfully and HTTPS does the same thing but with security.
+	
+	2. IP :-
+		IP is network layer protocol and it attach source and destination IP to the data.
+		
+	3. TCP(Transmission Control Protocol) :-
+		TCP is transport layer protocol and it convert data into packets and make their sequence and acknowledge that the data is transported successfully and if not, it will resend it again.
+	
+	4. UDP(User Datagram Protocol) :-
+		UDP also converts data into packets and it transfer the data very fast, but it does not ensure weather the data is successfully transported or not.
